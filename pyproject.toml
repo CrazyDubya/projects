@@ -88,3 +88,12 @@ exclude_lines = [
     "class .*\\bProtocol\\):",
     "@(abc\\.)?abstractmethod",
 ]
+# Ruff: the same hard checks CI runs with flake8 (syntax errors, undefined names),
+# so `ruff check .` is a fast local stand-in. Widen `select` per project as code is cleaned up.
+[tool.ruff]
+line-length = 127
+target-version = "py38"
+extend-exclude = ["instance"]
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]
