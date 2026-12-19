@@ -46,6 +46,7 @@ python3 scripts/projects_cli.py run nomic          # run a project's entry scrip
 python3 scripts/projects_cli.py run 4x:tech_tree.py  # pick a script when a project has several
 python3 scripts/projects_cli.py check-index        # project folders INDEX.md doesn't list (exit 1 on drift)
 python3 scripts/check_standards.py                 # README sections and docstring counts vs PROJECT_STANDARDS.md
+python3 scripts/smoke_check.py                     # every project file compiles; no tracked keys or .env files
 ```
 `check-index` and `check_standards.py` only report; INDEX.md stays hand-written.
 
