@@ -19,12 +19,13 @@
 
 2. **Run the Script**:
     ```bash
-    python header.py
+    python header.py path/to/folder --dry-run   # list files that need a header
+    python header.py path/to/folder             # add the missing headers
     ```
 
 3. **Interact with the Script**:
    - The script will process all Python files in the specified directory and update their headers if needed.
-   - By default, the script processes files in the directory `/Users/puppuccino/PycharmProjects/inner_mon/`.
+   - The folder is required; nothing runs without one. The header is inserted as a new line (after a `#!` line), so no existing line is overwritten.
 
 ## Example
 ```bash
